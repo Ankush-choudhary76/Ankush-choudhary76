@@ -158,16 +158,46 @@ Provider discovery and enrichment through **NPPES registry lookups**, web search
 
 ## 🧪 From the lab to the real world
 
-| Experience | What I worked on |
-| --- | --- |
-| **Python Developer · CassandraResearch, Australia** <br/> *Oct 2025 – Present* | ML/CV automation, preprocessing workflows, generative AI integrations, and validation systems. |
-| **AI/ML Engineer Intern · NirveonX Omnicare** <br/> *Sep 2025 – Mar 2026* | Multimodal healthcare AI, image preprocessing, and backend inference workflows. |
-| **AI/ML Research Intern · IIIT Hyderabad / VISWAM.AI** <br/> *Jul 2025 – Aug 2025* | Data curation, multilingual NLP preprocessing, and low-resource Indian-language ML experiments. |
+
+## 💼 Professional Experience
+
+### AI/ML Engineer Intern — NirveonX Omnicare Pvt. Ltd.
+`Sep 2025 – Mar 2026`
+
+- Developed multimodal healthcare AI systems integrating LLMs and Computer Vision.
+- Worked on medical image processing and intelligent diagnostic assistance pipelines.
+- Contributed to scalable AI backend services and inference workflows.
+
+**Tech Stack:** Python · OpenCV · LLMs · FastAPI · Multimodal AI
+
+---
+
+### AI/ML Research Intern — IIIT Hyderabad | VISWAM.AI
+`Jul 2025 – Aug 2025`
+
+- Worked on multilingual NLP pipelines for low-resource Indian languages.
+- Contributed to dataset curation, preprocessing, and linguistic data validation.
+- Explored feature engineering and machine learning techniques for language-specific tasks.
+
+**Tech Stack:** Python · NLP · Machine Learning · Pandas · NumPy
+
+---
+
+### Data Analysis Intern — Samatrix Consulting Pvt. Ltd.
+`Jun 2025 – Jul 2025` | Gurugram, India
+
+- Performed data cleaning, preprocessing, and exploratory data analysis.
+- Applied statistical techniques to identify meaningful patterns and trends.
+- Worked with Random Forest and XGBoost for predictive modeling.
+- Evaluated machine learning models using relevant performance metrics.
+
+**Tech Stack:** Python · Pandas · NumPy · Scikit-learn · XGBoost · Random Forest
+
 
 ## 🏅 Milestones beyond projects
 
 - 🌍 **NASA Space Apps Challenge 2024 — Global Nominee** for **Agriaura**, an AI-powered agricultural intelligence concept.
-- 🧩 **900+ DSA problems solved** across LeetCode, GeeksforGeeks, and Codeforces *(self-reported tally)*.
+- 🧩 **1100+ DSA problems solved** across LeetCode, GeeksforGeeks, and Codeforces *(self-reported tally)*.
 - 📚 Continuing to explore **ML research, AI systems, and engineering fundamentals** through hands-on builds.
 
 

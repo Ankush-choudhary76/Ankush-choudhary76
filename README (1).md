@@ -170,12 +170,21 @@ Provider discovery and enrichment through **NPPES registry lookups**, web search
 - 🧩 **900+ DSA problems solved** across LeetCode, GeeksforGeeks, and Codeforces *(self-reported tally)*.
 - 📚 Continuing to explore **ML research, AI systems, and engineering fundamentals** through hands-on builds.
 
-## 📈 GitHub activity
+
+## 📊 GitHub Activity & Statistics
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Ankush-choudhary76&show_icons=true&theme=github_dark&hide_border=true" height="165" alt="GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ankush-choudhary76&layout=compact&theme=github_dark&hide_border=true&langs_count=8" height="165" alt="Top languages by GitHub code" />
+
+  <img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Ankush-choudhary76&theme=tokyonight" alt="GitHub Contributions"/>
+
+  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Ankush-choudhary76&theme=tokyonight" alt="GitHub Stats"/>
+
+  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Ankush-choudhary76&theme=tokyonight" alt="Top Languages"/>
+
+  <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=Ankush-choudhary76&theme=tokyo-night&hide_border=true" alt="Contribution Graph"/>
+
 </div>
+
 
 > GitHub language stats describe repository code volume, not proficiency. Stats cards depend on third-party availability.
 

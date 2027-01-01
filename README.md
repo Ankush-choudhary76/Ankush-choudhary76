@@ -1,4 +1,4 @@
-    <div align="center">
+   
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:071526,50:0b3555,100:00c2b8&text=ANKUSH%20CHOUDHARY&fontColor=ffffff&fontSize=43&fontAlignY=37&desc=AI%20Systems%20%E2%80%A2%20Machine%20Learning%20%E2%80%A2%20Software%20Engineering&descAlignY=58&descSize=17&animation=fadeIn" width="100%" alt="Ankush Choudhary profile banner" />
 
